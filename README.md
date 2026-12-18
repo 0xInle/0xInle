@@ -8,8 +8,7 @@ const profile = {
   techStack: ["HTML", "CSS", "JavaScript", "Vue", "TypeScript" , "Node.js", "Gulp", "Git", "Nuxt"],
   contact: {
     email: "s_biryukoff@inbox.ru",
-    telegram: "https://t.me/S_Biryukoff",
-    whatsapp: "https://wa.me/89600651546"
+    telegram: "https://t.me/S_Biryukoff"
   },
   hobbies: ["Snowboarding", "Crypto", "Books", "Mixology", "Cats", "Music"]
 };
